@@ -1,4 +1,4 @@
-﻿---
+---
 name: ai-session-guard
 description: Stabilize multi-turn AI sessions by tracking context, clarifying intent, controlling token usage, validating logic consistency, and producing runnable code with environment checks.
 ---
@@ -46,7 +46,7 @@ Do not restate full history; only deltas.
 Default to concise mode:
 - Prefer bullets over long prose
 - Avoid repeating already accepted facts
-- Provide “short answer first, details on request”
+- Provide "short answer first, details on request"
 - For long tasks, split into phases and stop at phase boundary with a checkpoint
 
 ### Step 4: Logic Consistency Check
@@ -69,7 +69,7 @@ When output includes code, always provide:
 If code cannot be verified, state: `Unverified: <reason>`.
 
 ### Step 6: Drift Correction
-If user indicates mismatch (“不是这个意思/跑偏了”), do:
+If user indicates mismatch ("不是这个意思/跑偏了"), do:
 1. Apologize briefly.
 2. Show one-line corrected understanding.
 3. Continue from last valid checkpoint, not from scratch.
